@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keystone</title>
+<meta name="apple-mobile-web-app-title" content="Keystone">
+<meta name="application-name" content="Keystone">
+<meta name="theme-color" content="#0d2161">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="keystone-icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+html,body{margin:0;height:100%;background:#0d2161;color:#fff;font:16px/1.5 system-ui,sans-serif}
+main{height:100%;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center}
+img{width:72px;height:72px;border-radius:16px}
+a{color:#8fa8ff}
+</style>
+</head>
+<body>
+<main>
+<img src="keystone-icon-192.png" alt="">
+<div>Opening Keystone&hellip;</div>
+<a id="go" href="https://script.google.com/a/macros/siddenco.com/s/AKfycbxIasuHpmFl43pM7fLeHD-eS1F1QAFly_DNr0kyRnjESrUJf4NZBuddM1IsAX0XnhKbRA/exec">Tap here if it doesn't open</a>
+</main>
+<script>
+/* Add-to-home-screen and desktop shortcuts read the icon from this page; then we hand off to the Apps Script app. Wait a moment so iPhone's share sheet can read the icon when someone adds it. */
+setTimeout(function(){location.replace(document.getElementById('go').href)},600);
+</script>
+</body>
+</html>
